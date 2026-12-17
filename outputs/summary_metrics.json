@@ -1,0 +1,32 @@
+{
+  "versions": {
+    "python": "3.12.6",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "scikit_learn": "1.9.0"
+  },
+  "clean_rows": 12205,
+  "train_rows": 9764,
+  "test_rows": 2441,
+  "best_params": {
+    "model__learning_rate": 0.05,
+    "model__max_depth": 4,
+    "model__n_estimators": 100
+  },
+  "best_cv_roc_auc": 0.9308,
+  "test_roc_auc": 0.9375,
+  "test_pr_auc": 0.7502,
+  "test_accuracy_05": 0.9033,
+  "test_f1_05": 0.6657,
+  "confusion_matrix_05": [
+    [
+      1970,
+      89
+    ],
+    [
+      147,
+      235
+    ]
+  ]
+}

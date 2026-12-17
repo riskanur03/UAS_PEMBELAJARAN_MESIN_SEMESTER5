@@ -1,0 +1,22 @@
+# Byte-compiled / cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Lingkungan virtual & Jupyter
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# File sensitif / kredensial / data mentah berlebih
+.env
+.env.*
+*.key
+*.pem
+*.token
+*.secret
+
+# File sistem OS
+.DS_Store
+Thumbs.db
